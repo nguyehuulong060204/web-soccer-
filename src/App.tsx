@@ -1,13 +1,7 @@
-
-import './App.css'
+import IndexRouter from "@/routes";
 
 function App() {
-
-  return (
-    <>
-      <h1>hello</h1>
-    </>
-  )
+  return <IndexRouter />;
 }
 
-export default App
+export default App;
