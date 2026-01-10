@@ -7,22 +7,27 @@ import StaffLayout from "../layouts/StaffLayout";
 import staffRouter from "./staff.routes";
 
 
-
 const indexRouter = () => {
   return (
     <BrowserRouter>
-        <Routes>
-            <Route element={<UserLayout/>} />
-            {userRoutes()}
-        </Routes>
-        <Routes>
-            <Route element={<AdminLayout/>} />
-            {adminRouter()}
-        </Routes>
-        <Routes>
-            <Route element={<StaffLayout/>} />
-            {staffRouter()}
-        </Routes>
+      <Routes>
+
+        {/* USER */}
+        <Route element={<UserLayout />}>
+          {userRoutes()}
+        </Route>
+
+        {/* ADMIN */}
+        <Route path="/admin" element={<AdminLayout />}>
+          {adminRouter()}
+        </Route>
+
+        {/* STAFF */}
+        <Route path="/staff" element={<StaffLayout />}>
+          {staffRouter()}
+        </Route>
+
+      </Routes>
     </BrowserRouter>
   )
 }
